@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KEML @ C4AI — HarpIA</title>
+  <title>Plataforma HarpIA — KEML @ C4AI</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -11,18 +11,19 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo-brand">
-        <img src="img/logo-harpia.svg" alt="HarpIA Logo" class="brand-logo-img">
+        <img src="img/logo-harpia.svg" alt="Plataforma HarpIA" class="brand-logo-img">
       </a>
 
       <nav class="main-nav">
         <ul>
-          <li class="active"><a href="#">Início</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#modulos">Módulos</a></li>
+          <li class="active"><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="modulos.html">Módulos</a></li>
           <li><a href="recursos.html">Recursos</a></li>
-          <li><a href="contato.html">Contato</a></li>
           <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="formacao.html">Formação</a></li>
           <li><a href="duvidas.html">Dúvidas frequentes</a></li>
+          <li><a href="contato.html">Contato</a></li>
         </ul>
       </nav>
 
@@ -37,20 +38,21 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <span class="badge">Inteligência Artificial · C4AI</span>
-          <h1>Plataforma de IA e <span class="highlight">Aprendizado contínuo</span></h1>
+          <span class="badge">KEML @ C4AI · USP</span>
+          <h1>Avaliar modelos de linguagem exige mais do que testar respostas.</h1>
           <p class="lead">
-            Desenvolvimento de modelos e ferramentas focados em inteligência computacional e processamento de conhecimento.
+            A Plataforma HarpIA reúne conhecimento científico, métodos e recursos computacionais para apoiar a avaliação de grandes modelos de linguagem (LLMs) e de sistemas que os utilizam. Desenvolvida no ambiente de pesquisa do KEML-C4AI, a plataforma oferece recursos para estruturar, executar e analisar avaliações, abrangendo suporte a procedimentos automatizados e julgamento humano.
           </p>
           <div class="hero-actions">
-            <a href="#modulos" class="btn btn-primary">Explorar Módulos</a>
-            <a href="#sobre" class="btn btn-outline">Saiba Mais</a>
+            <a href="sobre.html" class="btn btn-primary">Conheça a plataforma</a>
+            <a href="recursos.html" class="btn btn-outline">Código-fonte e instalação</a>
           </div>
         </div>
 
         <div class="hero-visual">
           <div class="hero-visual-box">
-            <img src="img/logo-harpia.svg" alt="HarpIA - Plataforma C4AI" class="hero-visual-logo">
+            <!-- Substitua pelo arquivo do logo completo da HarpIA -->
+            <img src="img/logo-harpia.svg" alt="Plataforma HarpIA" class="hero-visual-logo">
           </div>
         </div>
       </div>
@@ -58,22 +60,16 @@
 
     <section id="sobre" class="about">
       <div class="container about-inner">
-        
         <div class="about-left">
           <div class="about-text">
-            <span class="eyebrow">SOBRE O PROJETO</span>
+            <span class="eyebrow">SOBRE A PLATAFORMA</span>
+            <h2>Uma abordagem estruturada para a avaliação</h2>
             <p>
-              O laboratório desenvolve pesquisas avançadas em Inteligência Artificial, integrando dados estruturados e conhecimento para criar soluções escaláveis.
+              A avaliação de modelos de linguagem envolve diferentes métodos, critérios e perspectivas. Dependendo do objetivo, pode ser necessário investigar respostas individuais, interações prolongadas, propriedades específicas de um modelo ou o comportamento de sistemas completos que incorporam esses modelos.
             </p>
             <p>
-              Integrado ao C4AI, a plataforma busca conectar modelos preditivos a aplicações práticas de impacto técnico e científico.
+              A Plataforma HarpIA oferece instrumentos para facilitar diferentes procedimentos de avaliação, permitindo definir protocolos, registrar interações e produzir dados que apoiem análises e decisões.
             </p>
-          </div>
-
-          <div class="about-preview">
-            <div class="preview-box">
-              <img src="img/lab.svg" alt="Ilustração sobre o projeto" class="preview-img">
-            </div>
           </div>
         </div>
 
@@ -81,36 +77,31 @@
           <li class="feature-box">
             <span class="dot"></span>
             <div class="feature-content">
-              <strong>Produtividade</strong>
-              <span>Ferramentas reutilizáveis e concatenáveis</span>
+              <a href="sobre.html#concepcao"><strong>Nossa concepção de avaliação</strong></a>
             </div>
           </li>
 
           <li class="feature-box">
             <span class="dot"></span>
             <div class="feature-content">
-              <strong>Reprodutibilidade</strong>
-              <span>Resultados documentados em JSON</span>
+              <a href="sobre.html#principios"><strong>Princípios metodológicos</strong></a>
             </div>
           </li>
 
           <li class="feature-box">
             <span class="dot"></span>
             <div class="feature-content">
-              <strong>Padronização</strong>
-              <span>Interfaces compatíveis entre módulos</span>
+              <a href="sobre.html#integracao"><strong>Integração e rastreabilidade das avaliações</strong></a>
             </div>
           </li>
 
           <li class="feature-box">
             <span class="dot"></span>
             <div class="feature-content">
-              <strong>Transparência</strong>
-              <span>Política de código aberto</span>
+              <a href="sobre.html#colaboracao"><strong>Desenvolvimento aberto e colaboração</strong></a>
             </div>
           </li>
         </ul>
-
       </div>
     </section>
 
@@ -118,8 +109,7 @@
       <div class="container">
         <div class="modules-header">
           <span class="eyebrow">MÓDULOS</span>
-          <h2>Conheça as ferramentas da plataforma</h2>
-          <p class="section-sub">Acompanhe o estágio de desenvolvimento de cada módulo.</p>
+          <h2>Dois módulos complementares</h2>
         </div>
 
         <div class="modules-showcase">
@@ -129,54 +119,53 @@
               <div class="module-info">
                 <div class="module-card">
                   <div class="module-card-top">
-                    <div class="module-icon"><img src="img/logo.svg" alt="logo harpia"></div>
+                    <div class="module-icon"><img src="img/logo.svg" alt="Ícone HarpIA"></div>
                     <span class="module-tag">disponível</span>
                   </div>
-                  <h3>HarpIA Lab</h3>
-                  <span class="module-cat">AVALIAÇÃO AUTOMATIZADA DE LLMS</span>
+                  <h3>HarpIA Lab — Avaliação automatizada</h3>
                   <p>
-                    Automação de avaliação com métricas como BERTScore, BLEU, METEOR e MoverScore. Interface web e linha de comando.
+                    Oferece recursos para executar métricas de avaliação de respostas, investigar propriedades de sistemas de geração aumentada por recuperação (RAG), realizar testes de robustez e analisar resultados por meio de visualizações gráficas. Pode ser utilizado programaticamente, como biblioteca, ou por interface web.
                   </p>
-                  <a href="harpia-lab.html" class="module-link">Explorar</a>
+                  <a href="modulos.html#lab" class="module-link">Explorar</a>
                 </div>
               </div>
               <div class="module-preview">
                 <div class="preview-box">
-                  <img src="img/lab.svg" alt="Prévia da Plataforma HarpIA Lab" class="preview-img">
+                  <span class="footer-muted">Capturas de tela em breve</span>
                 </div>
               </div>
             </div>
 
             <div class="module-features-grid">
+              <a href="modulos.html#lab" class="sub-feature-card">
+                <span class="dot"></span>
+                <div class="feature-content">
+                  <strong>Conheça o HarpIA Lab</strong>
+                  <span>Detalhes do módulo</span>
+                </div>
+              </a>
+
+              <a href="recursos.html#lab" class="sub-feature-card">
+                <span class="dot"></span>
+                <div class="feature-content">
+                  <strong>Acesse o código-fonte</strong>
+                  <span>Repositório e instalação</span>
+                </div>
+              </a>
+
               <div class="sub-feature-card">
                 <span class="dot"></span>
                 <div class="feature-content">
-                  <strong>Métricas Lexicais e Semânticas</strong>
-                  <span>BLEU, ROUGE, BERTScore e MoverScore integrados</span>
+                  <strong>Navegue na interface gráfica</strong>
+                  <span>Em breve</span>
                 </div>
               </div>
 
               <div class="sub-feature-card">
                 <span class="dot"></span>
                 <div class="feature-content">
-                  <strong>Interface Web & CLI</strong>
-                  <span>Suporte tanto a uso visual quanto a automação por terminal</span>
-                </div>
-              </div>
-
-              <div class="sub-feature-card">
-                <span class="dot"></span>
-                <div class="feature-content">
-                  <strong>Processamento em Lote</strong>
-                  <span>Avaliação rápida de múltiplos datasets simultaneamente</span>
-                </div>
-              </div>
-
-              <div class="sub-feature-card">
-                <span class="dot"></span>
-                <div class="feature-content">
-                  <strong>Exportação de Resultados</strong>
-                  <span>Relatórios detalhados exportáveis em formato JSON</span>
+                  <strong>Conheça nossas métricas</strong>
+                  <span>Em breve</span>
                 </div>
               </div>
             </div>
@@ -187,54 +176,53 @@
               <div class="module-info">
                 <div class="module-card">
                   <div class="module-card-top">
-                    <div class="module-icon"><img src="img/logo.svg" alt=""></div>
+                    <div class="module-icon"><img src="img/logo.svg" alt="Ícone HarpIA"></div>
                     <span class="module-tag">disponível</span>
                   </div>
-                  <h3>HarpIA Survey</h3>
-                  <span class="module-cat">AVALIAÇÃO HUMANA DE LLMS</span>
+                  <h3>HarpIA Survey — Avaliação humana</h3>
                   <p>
-                    Suporte a estudos com avaliadores humanos. Criação de equipes, tarefas e coleta de respostas via Moodle customizado.
+                    Oferece recursos para planejar e conduzir avaliações humanas estruturadas, organizando interações com sistemas, protocolos de avaliação e julgamentos realizados por avaliadores. Integrado ao Moodle, permite realizar avaliações de respostas individuais, conversas completas e interações ramificadas que facilitam testes adversariais.
                   </p>
-                  <a href="harpia-survey.html" class="module-link">Explorar</a>
+                  <a href="modulos.html#survey" class="module-link">Explorar</a>
                 </div>
               </div>
               <div class="module-preview">
                 <div class="preview-box">
-                  <img src="img/lab.svg" alt="Prévia da Plataforma HarpIA Survey" class="preview-img">
+                  <span class="footer-muted">Capturas de tela em breve</span>
                 </div>
               </div>
             </div>
 
             <div class="module-features-grid">
+              <a href="modulos.html#survey" class="sub-feature-card">
+                <span class="dot"></span>
+                <div class="feature-content">
+                  <strong>Conheça o HarpIA Survey</strong>
+                  <span>Detalhes do módulo</span>
+                </div>
+              </a>
+
+              <a href="recursos.html#survey" class="sub-feature-card">
+                <span class="dot"></span>
+                <div class="feature-content">
+                  <strong>Acesse o código-fonte</strong>
+                  <span>Repositório e instalação</span>
+                </div>
+              </a>
+
               <div class="sub-feature-card">
                 <span class="dot"></span>
                 <div class="feature-content">
-                  <strong>Gestão de Avaliadores</strong>
-                  <span>Criação e controle de equipes de avaliação humana</span>
+                  <strong>Navegue na interface gráfica</strong>
+                  <span>Em breve</span>
                 </div>
               </div>
 
               <div class="sub-feature-card">
                 <span class="dot"></span>
                 <div class="feature-content">
-                  <strong>Moodle Customizado</strong>
-                  <span>Ambiente nativo para atribuição e coleta de tarefas</span>
-                </div>
-              </div>
-
-              <div class="sub-feature-card">
-                <span class="dot"></span>
-                <div class="feature-content">
-                  <strong>Acordo Inter-Avaliadores</strong>
-                  <span>Cálculo automatizado de métricas de concordância</span>
-                </div>
-              </div>
-
-              <div class="sub-feature-card">
-                <span class="dot"></span>
-                <div class="feature-content">
-                  <strong>Formulários Dinâmicos</strong>
-                  <span>Crie questionários adaptados a cada tipo de tarefa</span>
+                  <strong>Conheça nossas tarefas</strong>
+                  <span>Em breve</span>
                 </div>
               </div>
             </div>
@@ -244,13 +232,66 @@
       </div>
     </section>
 
+    <section class="about">
+      <div class="container about-inner">
+        <div class="about-left">
+          <div class="about-text">
+            <h2>Avaliação em diferentes contextos</h2>
+            <p>
+              A Plataforma HarpIA pode ser utilizada para avaliar componentes e sistemas que incorporam LLMs, apoiar a investigação e a seleção de modelos para aplicações específicas e conduzir experimentos sobre capacidades e limitações de modelos de linguagem. Sua arquitetura permite a integração aos fluxos de informação de sistemas avaliados, favorecendo o registro das interações e a documentação dos procedimentos e resultados.
+            </p>
+            <div class="hero-actions">
+              <a href="projetos.html" class="btn btn-primary">Onde a plataforma já foi usada</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="preview-box">
+            <!-- Adicione a imagem de arquitetura em img/ -->
+            <img src="img/arquitetura-contextos.png" alt="Arquitetura da Plataforma HarpIA" class="preview-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="modules">
+      <div class="container about-inner">
+        <div class="hero-visual">
+          <div class="preview-box">
+            <!-- Adicione a imagem de formação e colaboração em img/ -->
+            <img src="img/formacao-colaboracao.png" alt="Formação e colaboração na Plataforma HarpIA" class="preview-img">
+          </div>
+        </div>
+        <div class="about-left">
+          <div class="about-text">
+            <h2>Formação e colaboração</h2>
+            <p>
+              A Plataforma HarpIA também apoia iniciativas de formação em avaliação de modelos de linguagem, combinando conhecimentos metodológicos e atividades práticas com os recursos da plataforma.
+            </p>
+            <div class="hero-actions">
+              <a href="formacao.html" class="btn btn-outline">Cursos e oportunidade de formação</a>
+            </div>
+            <p>
+              Como iniciativa de desenvolvimento aberto, busca ampliar a colaboração entre pesquisadores, estudantes, profissionais e instituições interessados em contribuir para a evolução dos métodos e recursos de avaliação.
+            </p>
+            <div class="hero-actions">
+              <a href="sobre.html#colaboracao" class="btn btn-primary">Desenvolvimento colaborativo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="quote">
       <div class="container">
+        <p class="lead">
+          A Plataforma HarpIA nasceu no grupo KEML-C4AI, a partir da necessidade de estruturar e padronizar procedimentos de avaliação em experimentos científicos do próprio grupo. Sua evolução reflete o compromisso com a disponibilização de conhecimento metodológico e recursos computacionais que possam apoiar diferentes iniciativas de avaliação de modelos de linguagem.
+        </p>
         <span class="quote-rule"></span>
         <blockquote>
-          "A integração entre dados e modelos de inteligência impulsiona a próxima fronteira da descoberta científica."
+          “Talvez mais do que uma plataforma, o HarpIA pode ser visto como um ecossistema para avaliação de grandes modelos de linguagem.”
         </blockquote>
-        <cite>C4AI, 2026</cite>
+        <cite>Equipe, 2025</cite>
       </div>
     </section>
 
@@ -267,15 +308,17 @@
       <div class="footer-col">
         <h4>NAVEGAÇÃO</h4>
         <ul>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#modulos">Módulos</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="modulos.html">Módulos</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="formacao.html">Formação</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4>RECURSOS</h4>
         <p>Documentação e publicações</p>
-        <a href="#" class="footer-link">Acessar portal</a>
+        <a href="recursos.html" class="footer-link">Acessar recursos</a>
       </div>
     </div>
   </footer>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulos — Plataforma HarpIA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-brand">
+        <img src="img/logo-harpia.svg" alt="Plataforma HarpIA" class="brand-logo-img">
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li class="active"><a href="modulos.html">Módulos</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="formacao.html">Formação</a></li>
+          <li><a href="duvidas.html">Dúvidas frequentes</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch">
+        <span>KEML @ C4AI</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Cabeçalho da Página -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge"><img src="img/logo.svg" alt="Ícone HarpIA"> PLATAFORMA HARPIA</span>
+        <h1>Módulos da Plataforma</h1>
+        <p class="lead">
+          A Plataforma HarpIA reúne dois módulos complementares — <strong>HarpIA Lab</strong> e <strong>HarpIA Survey</strong> — que oferecem recursos para operacionalizar diferentes métodos e protocolos de avaliação de grandes modelos de linguagem (LLMs) e sistemas que os utilizam.
+        </p>
+        <div class="hero-actions" style="margin-top: 24px;">
+          <a href="#lab" class="btn btn-primary">HarpIA Lab</a>
+          <a href="#survey" class="btn btn-outline">HarpIA Survey</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== HARPIA LAB ======================== -->
+    <section id="lab" class="section-block">
+      <div class="container">
+        <span class="badge"><img src="img/logo.svg" alt="Ícone HarpIA"> AVALIAÇÃO AUTOMATIZADA DE LLMS</span>
+        <h2>HarpIA Lab</h2>
+        <p class="lead">
+          Oferece recursos para executar métricas de avaliação de respostas, investigar propriedades de sistemas de geração aumentada por recuperação (RAG), realizar testes de robustez e analisar resultados por meio de visualizações gráficas. Aceita arquivos JSON com saídas de LLMs e métricas desejadas como entrada — desacoplado do processo de construção ou otimização dos modelos. Pode ser utilizado programaticamente, como biblioteca, ou por interface web.
+        </p>
+
+        <div class="hero-actions" style="margin: 24px 0 32px;">
+          <a href="recursos.html#lab" class="btn btn-outline">Código-fonte e instalação</a>
+        </div>
+
+        <span class="eyebrow">CARACTERÍSTICAS</span>
+        <div class="grid-2" style="margin-bottom: 40px;">
+          <div class="feature-card">
+            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
+            <div>
+              <strong>Agnóstico a LLMs</strong>
+              <p>Funciona com todas as respostas de modelos via gateway Python.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
+            <div>
+              <strong>Reprodutibilidade</strong>
+              <p>Resultados documentados em JSON para análise posterior e replicação.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
+            <div>
+              <strong>Eficiência</strong>
+              <p>Reduz esforço em implementações ad-hoc de avaliação.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
+            <div>
+              <strong>Análise comparativa</strong>
+              <p>Compara múltiplos LLMs via visualizações e métodos estatísticos.</p>
+            </div>
+          </div>
+        </div>
+
+        <span class="eyebrow">ESTÁGIO DE DESENVOLVIMENTO</span>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-badge current">v1.0</div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <strong>Disponível</strong>
+              </div>
+              <span class="timeline-title">Interface web + métricas core</span>
+              <p>• Interface web</p>
+              <p>• BERTScore</p>
+              <p>• BLEU</p>
+              <p>• METEOR</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge future">v2.0</div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <strong>Em desenvolvimento</strong>
+              </div>
+              <span class="timeline-title">Novas métricas e análise exploratória</span>
+              <p>• Novas métricas quantitativas</p>
+              <p>• Avaliação RAG</p>
+              <p>• Visualizações e tabelas estatísticas</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge future">v3.0</div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <strong>Planejado (Pesquisa)</strong>
+              </div>
+              <span class="timeline-title">Validação estatística avançada</span>
+              <p>• Métricas sem referência semântica</p>
+              <p>• Comparação de múltiplos modelos LLM</p>
+              <p>• Visualizações aprimoradas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== HARPIA SURVEY ======================== -->
+    <section id="survey" class="section-block bg-soft">
+      <div class="container">
+        <span class="badge"><img src="img/logo.svg" alt="Ícone HarpIA"> AVALIAÇÃO HUMANA DE LLMS</span>
+        <h2>HarpIA Survey</h2>
+        <p class="lead">
+          Oferece recursos para planejar e conduzir avaliações humanas estruturadas, organizando interações com sistemas, protocolos de avaliação e julgamentos realizados por avaliadores. Integrado ao Moodle customizado, permite realizar avaliações de respostas individuais, conversas completas e interações ramificadas que facilitam testes adversariais.
+        </p>
+
+        <div class="hero-actions" style="margin: 24px 0 32px;">
+          <a href="recursos.html#survey" class="btn btn-outline">Código-fonte e instalação</a>
+        </div>
+
+        <span class="eyebrow">ARQUITETURA</span>
+        <div class="grid-3" style="margin-bottom: 40px;">
+          <div class="info-card">
+            <h4>Plugin Moodle 1</h4>
+            <p>Interface de pesquisador: criação de equipes, tarefas e estratégias de prompt engineering.</p>
+          </div>
+          <div class="info-card">
+            <h4>Gateway LLM</h4>
+            <p>Gerencia as submissões de prompts e apresenta respostas dos modelos aos avaliadores.</p>
+          </div>
+          <div class="info-card">
+            <h4>Plugin Moodle 2</h4>
+            <p>Interface do avaliador: interação com LLMs e resposta aos questionários.</p>
+          </div>
+        </div>
+
+        <span class="eyebrow">CARACTERÍSTICAS</span>
+        <div class="grid-2" style="margin-bottom: 40px;">
+          <div class="feature-card">
+            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
+            <div>
+              <strong>Baseado em Moodle</strong>
+              <p>Autenticação robusta, persistência de dados e personalização nativa.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
+            <div>
+              <strong>Baixo acoplamento</strong>
+              <p>Três componentes independentes via APIs internas.</p>
+            </div>
