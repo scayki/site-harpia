@@ -130,7 +130,6 @@ img {
 }
 
 .badge img,
-.feature-icon img,
 .module-icon img {
   width: 24px;
   height: 24px;
@@ -569,16 +568,19 @@ img {
   padding: 20px;
 }
 
+/* Ajuste dos 6 ícones de Princípios metodológicos (sobre.html) */
 .feature-icon {
-  font-size: 20px;
-  background: var(--color-bg-soft);
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  padding: 4px;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+}
+
+.feature-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .feature-card strong {
@@ -613,7 +615,7 @@ img {
   border-radius: 999px;
   flex-shrink: 0;
 }
-
+feature-icon
 .timeline-badge.current {
   background: #e6f2ef;
   color: var(--color-accent);
