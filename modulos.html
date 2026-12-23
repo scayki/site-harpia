@@ -35,152 +35,255 @@
 
   <main>
 
-    <!-- Cabeçalho da Página -->
     <section class="page-hero">
       <div class="container">
         <span class="badge"><img src="img/logo.svg" alt="Ícone HarpIA"> PLATAFORMA HARPIA</span>
-        <h1>Módulos da Plataforma</h1>
+        <h1>Módulos</h1>
         <p class="lead">
-          A Plataforma HarpIA reúne dois módulos complementares — <strong>HarpIA Lab</strong> e <strong>HarpIA Survey</strong> — que oferecem recursos para operacionalizar diferentes métodos e protocolos de avaliação de grandes modelos de linguagem (LLMs) e sistemas que os utilizam.
+          A Plataforma HarpIA é organizada em dois módulos complementares, desenvolvidos para apoiar diferentes abordagens de avaliação de grandes modelos de linguagem e de sistemas que os utilizam.
         </p>
-        <div class="hero-actions" style="margin-top: 24px;">
-          <a href="#lab" class="btn btn-primary">HarpIA Lab</a>
-          <a href="#survey" class="btn btn-outline">HarpIA Survey</a>
-        </div>
+        <p class="lead mt-16">
+          O <strong>HarpIA Lab</strong> reúne recursos computacionais para executar avaliações automatizadas, aplicar métricas e procedimentos de teste e analisar resultados. O <strong>HarpIA Survey</strong> oferece suporte à avaliação humana estruturada, permitindo organizar interações com sistemas, definir protocolos e coletar julgamentos de avaliadores.
+        </p>
+        <p class="mt-16">
+          Os módulos podem ser utilizados de acordo com os objetivos de cada avaliação, permitindo combinar diferentes métodos e perspectivas. O HarpIA Lab, em especial, foi concebido para atender tanto a usuários que integram recursos de avaliação diretamente em seus experimentos quanto àqueles que preferem utilizar interfaces web. O HarpIA Survey roda sobre a plataforma Moodle.
+        </p>
       </div>
     </section>
 
-    <!-- ======================== HARPIA LAB ======================== -->
+    <!-- HARPIA LAB -->
     <section id="lab" class="section-block">
       <div class="container">
-        <span class="badge"><img src="img/logo.svg" alt="Ícone HarpIA"> AVALIAÇÃO AUTOMATIZADA DE LLMS</span>
+        <span class="eyebrow">MÓDULO 1</span>
         <h2>HarpIA Lab</h2>
-        <p class="lead">
-          Oferece recursos para executar métricas de avaliação de respostas, investigar propriedades de sistemas de geração aumentada por recuperação (RAG), realizar testes de robustez e analisar resultados por meio de visualizações gráficas. Aceita arquivos JSON com saídas de LLMs e métricas desejadas como entrada — desacoplado do processo de construção ou otimização dos modelos. Pode ser utilizado programaticamente, como biblioteca, ou por interface web.
+
+        <div class="preview-box mt-24 mb-24">
+          <img src="img/harpia-lab-imagem.jpeg" alt="HarpIA Lab — Avaliação automatizada de LLMs" class="preview-img">
+        </div>
+
+        <p>
+          O HarpIA Lab é o módulo da Plataforma HarpIA dedicado à execução de avaliações automatizadas de modelos de linguagem e sistemas que utilizam LLMs. Reúne métricas e procedimentos computacionais que permitem investigar diferentes aspectos das respostas produzidas pelos modelos e analisar seu comportamento diante de diferentes condições de entrada.
+        </p>
+        <p>
+          O módulo pode ser utilizado diretamente em experimentos computacionais, por meio de sua interface programática, ou por uma interface web, atendendo também a usuários que não possuem experiência em programação.
         </p>
 
-        <div class="hero-actions" style="margin: 24px 0 32px;">
-          <a href="recursos.html#lab" class="btn btn-outline">Código-fonte e instalação</a>
+        <h3 class="mt-24">Recursos de avaliação</h3>
+        <div class="grid-2 mt-16">
+          <article class="info-card">
+            <h4>Avaliação de respostas com referências</h4>
+            <p>O Lab disponibiliza um conjunto de métricas de Processamento de Linguagem Natural (PLN) para avaliar respostas produzidas a partir de entradas para as quais são fornecidas respostas de referência. As 23 métricas disponíveis contemplam diferentes abordagens de comparação, incluindo similaridade textual e semântica.</p>
+            <p class="mt-16"><strong>Métricas de comparação de respostas:</strong> AWE, BERTScore, BLEU, Google BLEU, Character Error Rate (CER), chrF, Copyright Edit Distance (Levenshtein), Copyright Edit Similarity, Copyright Longest Common Prefix, EED, Exact Match, F-measure, Greedy Matching, METEOR, MoverScore, NIST, Precision, Recall, ROUGE, Vector Extrema, Word Error Rate (WER) e Word F.</p>
+          </article>
+          <article class="info-card">
+            <h4>Avaliação de sistemas RAG</h4>
+            <p>O módulo incorpora métricas do framework RAGAS para investigar diferentes aspectos de sistemas de geração aumentada por recuperação (Retrieval-Augmented Generation). São nove métricas voltadas à análise de propriedades relacionadas às respostas geradas e aos contextos recuperados.</p>
+            <p class="mt-16"><strong>Métricas RAGAS:</strong> Context Entities Recall, Faithfulness, Noise Sensitivity, Response Relevancy, Context Precision (LLM com referência), Context Precision (sem LLM), Context Precision (LLM sem referência), Context Recall (LLM) e Context Recall (sem LLM).</p>
+          </article>
+          <article class="info-card">
+            <h4>Testes adversariais por transformações lexicais e sintáticas</h4>
+            <p>O Lab oferece procedimentos de teste que investigam a sensibilidade dos modelos a alterações realizadas nas entradas. O módulo contempla oito tipos de ataques baseados em transformações lexicais e sintáticas, incluindo geração de paráfrases e outras modificações dos textos de entrada. Os procedimentos também admitem customização.</p>
+            <p class="mt-16"><strong>Ataques adversariais:</strong> Character Attack, Custom Attack, Homoglyph Attack, Join Sentences Attack, Lemmatization Attack, Word Deletion Attack, Word Insertion Attack, Word Replacement Attack e Word Swap Attack.</p>
+          </article>
+          <article class="info-card">
+            <h4>Visualização dos resultados</h4>
+            <p>Os resultados das avaliações podem ser organizados em dashboards de gráficos, permitindo explorar e analisar os dados produzidos pelos diferentes procedimentos, ou usar resultados produzidos em esforços de avaliação anteriores.</p>
+            <p class="mt-16"><strong>Gráficos:</strong> dashboards customizáveis com gráficos de barras, histograma e de dispersão.</p>
+          </article>
         </div>
 
-        <span class="eyebrow">CARACTERÍSTICAS</span>
-        <div class="grid-2" style="margin-bottom: 40px;">
-          <div class="feature-card">
-            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
-            <div>
-              <strong>Agnóstico a LLMs</strong>
-              <p>Funciona com todas as respostas de modelos via gateway Python.</p>
-            </div>
-          </div>
-          <div class="feature-card">
-            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
-            <div>
-              <strong>Reprodutibilidade</strong>
-              <p>Resultados documentados em JSON para análise posterior e replicação.</p>
-            </div>
-          </div>
-          <div class="feature-card">
-            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
-            <div>
-              <strong>Eficiência</strong>
-              <p>Reduz esforço em implementações ad-hoc de avaliação.</p>
-            </div>
-          </div>
-          <div class="feature-card">
-            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
-            <div>
-              <strong>Análise comparativa</strong>
-              <p>Compara múltiplos LLMs via visualizações e métodos estatísticos.</p>
-            </div>
-          </div>
+        <h3 class="mt-24">Arquitetura</h3>
+        <p>O HarpIA Lab possui uma arquitetura organizada em três componentes principais: Frontend, Server e Library.</p>
+        <div class="grid-3 mt-16">
+          <article class="info-card">
+            <h4>HarpIA Lab Frontend</h4>
+            <p>Oferece uma interface gráfica web para configuração e execução das avaliações, permitindo que usuários interajam com os recursos do módulo sem precisar desenvolver código. Foi desenvolvido utilizando tecnologias do ecossistema JavaScript, incluindo ReactJS e NextJS.</p>
+          </article>
+          <article class="info-card">
+            <h4>HarpIA Lab Server</h4>
+            <p>Disponibiliza os serviços de avaliação, que podem ser acionados tanto pela interface gráfica quanto diretamente por linha de comando. Essa organização permite incorporar os procedimentos do Lab a scripts e fluxos computacionais personalizados.</p>
+          </article>
+          <article class="info-card">
+            <h4>HarpIA Lab Library</h4>
+            <p>Reúne as implementações das métricas e dos procedimentos computacionais de avaliação. Suas ferramentas são baseadas em tecnologias do ecossistema Python e utilizam, quando possível, implementações de bibliotecas consolidadas, como NLTK, PyTorch, Gensim e Evaluate, da Hugging Face.</p>
+          </article>
+        </div>
+        <p class="mt-16">
+          Os três componentes trabalham de forma articulada para executar tarefas de avaliação especificadas em arquivos JSON. Esses arquivos contêm as instâncias de avaliação, incluindo prompts, respostas esperadas e respostas obtidas, além das métricas selecionadas e dos parâmetros necessários para sua execução. O processamento produz arquivos estruturados com os resultados das métricas para cada instância e os respectivos resultados agregados, permitindo sua utilização em análises posteriores.
+        </p>
+
+        <div class="preview-box mt-24 mb-24">
+          <img src="img/container-harpia-lab.png" alt="Diagrama da arquitetura do Container HarpIA Lab" class="preview-img">
         </div>
 
-        <span class="eyebrow">ESTÁGIO DE DESENVOLVIMENTO</span>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-badge current">v1.0</div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <strong>Disponível</strong>
-              </div>
-              <span class="timeline-title">Interface web + métricas core</span>
-              <p>• Interface web</p>
-              <p>• BERTScore</p>
-              <p>• BLEU</p>
-              <p>• METEOR</p>
-            </div>
-          </div>
+        <h3>Organização dos dados de avaliação</h3>
+        <p>
+          O HarpIA Lab utiliza estruturas padronizadas de entrada e saída, baseadas em arquivos JSON. Os dados de entrada contêm as instâncias de avaliação, incluindo prompts, respostas esperadas e respostas obtidas, além das métricas selecionadas e dos parâmetros necessários para sua execução. Os resultados são disponibilizados em estruturas que permitem sua utilização em procedimentos posteriores de análise. No uso da interface gráfica, as métricas e parâmetros podem ser escolhidos durante a navegação na ferramenta.
+        </p>
 
-          <div class="timeline-item">
-            <div class="timeline-badge future">v2.0</div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <strong>Em desenvolvimento</strong>
-              </div>
-              <span class="timeline-title">Novas métricas e análise exploratória</span>
-              <p>• Novas métricas quantitativas</p>
-              <p>• Avaliação RAG</p>
-              <p>• Visualizações e tabelas estatísticas</p>
-            </div>
-          </div>
+        <h3 class="mt-24">Formas de utilização</h3>
+        <div class="grid-2 mt-16">
+          <article class="info-card">
+            <h4>Interface programática</h4>
+            <p>Como biblioteca, integrada diretamente ao código de experimentos e aplicações, permitindo incorporar os procedimentos de avaliação aos fluxos computacionais existentes.</p>
+          </article>
+          <article class="info-card">
+            <h4>Interface gráfica (via browser)</h4>
+            <p>Por meio de uma interface gráfica, permitindo configurar e executar avaliações sem a necessidade de desenvolver código.</p>
+          </article>
+        </div>
+        <p class="mt-16">
+          O fluxo de trabalho no HarpIA Lab v1 é: o avaliador prepara o conjunto de dados que expressam o comportamento do LLM em uma determinada tarefa. A seguir, o avaliador submete os dados no formato esperado pela plataforma ao módulo HarpIA Lab e dispara a avaliação. A avaliação é executada pela plataforma e, ao final, os resultados podem ser baixados pelo avaliador para analisá-los usando ferramentas de sua preferência.
+        </p>
+        <p>
+          No HarpIA Lab v1, as métricas de PLN e RAGAS são executadas sobre o comportamento do LLM produzido fora da ferramenta. Não há chamadas online para o LLM. Chamadas online para o LLM avaliado ocorrem apenas na avaliação adversarial.
+        </p>
 
-          <div class="timeline-item">
-            <div class="timeline-badge future">v3.0</div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <strong>Planejado (Pesquisa)</strong>
-              </div>
-              <span class="timeline-title">Validação estatística avançada</span>
-              <p>• Métricas sem referência semântica</p>
-              <p>• Comparação de múltiplos modelos LLM</p>
-              <p>• Visualizações aprimoradas</p>
-            </div>
-          </div>
+        <div class="preview-box mt-24">
+          <img src="img/fluxo-harpia-lab.png" alt="Fluxo de trabalho em 5 etapas do HarpIA Lab" class="preview-img">
         </div>
       </div>
     </section>
 
-    <!-- ======================== HARPIA SURVEY ======================== -->
+    <!-- HARPIA SURVEY -->
     <section id="survey" class="section-block bg-soft">
       <div class="container">
-        <span class="badge"><img src="img/logo.svg" alt="Ícone HarpIA"> AVALIAÇÃO HUMANA DE LLMS</span>
+        <span class="eyebrow">MÓDULO 2</span>
         <h2>HarpIA Survey</h2>
-        <p class="lead">
-          Oferece recursos para planejar e conduzir avaliações humanas estruturadas, organizando interações com sistemas, protocolos de avaliação e julgamentos realizados por avaliadores. Integrado ao Moodle customizado, permite realizar avaliações de respostas individuais, conversas completas e interações ramificadas que facilitam testes adversariais.
+
+        <div class="preview-box mt-24 mb-24">
+          <img src="img/harpia-survey-hero.jpeg" alt="HarpIA Survey — Avaliação humana no Moodle" class="preview-img">
+        </div>
+
+        <p>
+          O HarpIA Survey é o módulo da Plataforma HarpIA dedicado à estruturação e execução de avaliações humanas de modelos de linguagem e sistemas que os utilizam. Desenvolvido como um plugin para o Moodle, utiliza a infraestrutura dessa plataforma para organizar avaliadores, disponibilizar atividades de avaliação e coletar julgamentos de forma estruturada.
+        </p>
+        <p>
+          O módulo permite definir protocolos de avaliação por meio de formulários configuráveis, que podem incluir questões de seleção, escalas Likert, campos de texto aberto e outros tipos de questão. Os critérios e procedimentos são definidos pelos responsáveis pela avaliação, de acordo com os objetivos e requisitos de cada estudo.
+        </p>
+        <p>
+          O HarpIA Survey possui duas versões, que refletem a evolução dos recursos de avaliação humana oferecidos pela plataforma.
         </p>
 
-        <div class="hero-actions" style="margin: 24px 0 32px;">
-          <a href="recursos.html#survey" class="btn btn-outline">Código-fonte e instalação</a>
+        <h3 class="mt-24">Modalidades de avaliação</h3>
+        <p>A versão 2 amplia as possibilidades de avaliação humana, oferecendo quatro modalidades de tarefas:</p>
+        <div class="grid-2 mt-16">
+          <article class="info-card principle-card">
+            <img src="img/01_perguntas_e_respostas.png" alt="Ícone Perguntas e respostas">
+            <div>
+              <h4>1. Perguntas e respostas</h4>
+              <p>O avaliador envia uma pergunta ao sistema avaliado, recebe a resposta e preenche um formulário de avaliação. Cada interação é tratada como uma unidade independente, permitindo investigar respostas individuais. Também presente na versão 1.</p>
+            </div>
+          </article>
+          <article class="info-card principle-card">
+            <img src="img/02_conversas.png" alt="Ícone Conversas">
+            <div>
+              <h4>2. Conversas</h4>
+              <p>O avaliador conduz uma interação com o sistema por meio de vários turnos e realiza a avaliação ao final da conversa, considerando o diálogo como um todo.</p>
+            </div>
+          </article>
+          <article class="info-card principle-card">
+            <img src="img/03_revisao_de_conversas.png" alt="Ícone Revisão de conversas">
+            <div>
+              <h4>3. Revisão de conversas</h4>
+              <p>Permite disponibilizar conversas previamente realizadas para que os avaliadores as examinem e preencham os respectivos formulários de avaliação. Essa modalidade permite avaliar interações sem exigir que os avaliadores participem diretamente de sua execução original.</p>
+            </div>
+          </article>
+          <article class="info-card principle-card">
+            <img src="img/04_conversas_em_arvore.png" alt="Ícone Conversas em árvore">
+            <div>
+              <h4>4. Conversas em árvore</h4>
+              <p>Permite construir conversas ramificadas, nas quais diferentes caminhos podem ser explorados a partir de pontos anteriores do diálogo. O contexto de cada ramo é preservado e o avaliador preenche o formulário de avaliação a cada turno. A maneira como as ramificações são criadas facilita, por exemplo, avaliações adversariais. Também presente na versão 1.</p>
+            </div>
+          </article>
         </div>
 
-        <span class="eyebrow">ARQUITETURA</span>
-        <div class="grid-3" style="margin-bottom: 40px;">
-          <div class="info-card">
-            <h4>Plugin Moodle 1</h4>
-            <p>Interface de pesquisador: criação de equipes, tarefas e estratégias de prompt engineering.</p>
-          </div>
-          <div class="info-card">
-            <h4>Gateway LLM</h4>
-            <p>Gerencia as submissões de prompts e apresenta respostas dos modelos aos avaliadores.</p>
-          </div>
-          <div class="info-card">
-            <h4>Plugin Moodle 2</h4>
-            <p>Interface do avaliador: interação com LLMs e resposta aos questionários.</p>
-          </div>
+        <h3 class="mt-24">Arquitetura — Versão 1</h3>
+        <p>
+          A arquitetura do módulo HarpIA Survey v1 se baseia fundamentalmente em quatro componentes: um servidor Moodle, dois plugins que estendem as funcionalidades nativas do Moodle e um gateway customizado. O primeiro deles trata-se de um servidor Moodle 4.5, acompanhado de um banco de dados (MySQL 8) e um servidor web (Apache 2.4).
+        </p>
+
+        <div class="preview-box mt-24 mb-24">
+          <img src="img/container-harpia-survey-v1.png" alt="Diagrama da arquitetura do Container HarpIA Survey v1" class="preview-img">
         </div>
 
-        <span class="eyebrow">CARACTERÍSTICAS</span>
-        <div class="grid-2" style="margin-bottom: 40px;">
-          <div class="feature-card">
-            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
-            <div>
-              <strong>Baseado em Moodle</strong>
-              <p>Autenticação robusta, persistência de dados e personalização nativa.</p>
-            </div>
-          </div>
-          <div class="feature-card">
-            <span class="feature-icon"><img src="img/logo.svg" alt=""></span>
-            <div>
-              <strong>Baixo acoplamento</strong>
-              <p>Três componentes independentes via APIs internas.</p>
-            </div>
+        <p>
+          Os dois plugins estendem funcionalidades do Moodle. O plugin <strong>HarpIA Interaction</strong> cria um tipo de campo que pode ser usado em atividades do tipo “Base de Dados”, permitindo o registro casado de prompts submetidos ao LLM e suas respostas. O plugin <strong>HarpIA Ajax</strong> coordena a submissão de prompts e o recebimento das respostas junto ao gateway customizado. A função do <strong>LLM Gateway</strong> é centralizar e abstrair chamadas a LLMs.
+        </p>
+
+        <div class="preview-box mt-24 mb-24">
+          <img src="img/harpia-survey-editar-campo.png" alt="Tela de edição de campo do plugin HarpIA Interaction no Moodle" class="preview-img">
+        </div>
+
+        <div class="grid-3 mt-16">
+          <article class="info-card">
+            <h4>Plugin HarpIA Interaction</h4>
+            <p>Durante a especificação da página web com a qual os participantes vão interagir, o pesquisador insere um campo do tipo “HarpIA Interaction”. A configuração tem três parâmetros importantes: (a) o tipo de modelo, (b) o prompt de sistema, e (c) o tipo de experimento.</p>
+          </article>
+          <article class="info-card">
+            <h4>Plugin HarpIA Ajax</h4>
+            <p>Implementa uma interação AJAX entre páginas do Moodle e o LLM Gateway, garantindo a formatação adequada do request e a extração adequada dos dados do response apresentados ao avaliador humano.</p>
+          </article>
+          <article class="info-card">
+            <h4>LLM Gateway</h4>
+            <p>Traduz requests no padrão do projeto HarpIA para o formato esperado por cada LLM e o serviço oposto para as responses. A API se baseia em serviços oferecidos pelo Ollama.</p>
+          </article>
+        </div>
+
+        <div class="btn-group mt-24">
+          <a href="https://github.com/C4AI/HarpIA_Survey" class="btn btn-primary" target="_blank" rel="noopener">Código-fonte v1 (GitHub)</a>
+          <span class="btn btn-outline">Vídeo de apresentação: em breve</span>
+        </div>
+
+        <h3 class="mt-24">Versão 2</h3>
+        <p>Em construção… <strong>Código-fonte:</strong> em breve.</p>
+
+        <h3 class="mt-24">Organização, dados e resultados</h3>
+        <p>
+          Por ser integrado ao Moodle, o HarpIA Survey permite organizar avaliadores como participantes de cursos e disponibilizar as atividades de avaliação nesse ambiente. Os protocolos são implementados por meio de formulários configuráveis, definidos de acordo com os objetivos da avaliação. Os dados são disponibilizados em planilhas para processamento e análise posteriores, independentes da plataforma.
+        </p>
+
+        <h3 class="mt-24">Formas de utilização do Survey</h3>
+        <p>
+          O HarpIA Survey é utilizado por meio de interface web, como atividade integrada ao Moodle. Uma vez instalado, a tarefa de avaliação pode ser especificada, os avaliadores podem ser registrados e, após a participação no estudo, os dados coletados podem ser exportados para análise usando ferramentas estatísticas de preferência do projetista da avaliação.
+        </p>
+
+        <div class="preview-box mt-24">
+          <img src="img/fluxo-harpia-survey.png" alt="Fluxo de trabalho em 7 etapas do HarpIA Survey" class="preview-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <a href="index.html" class="btn btn-outline">&larr; Voltar para o Início</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>KEML @ C4AI</h4>
+        <p class="footer-muted">Centro de Inteligência Artificial</p>
+        <p>Universidade de São Paulo (USP)<br>São Paulo, SP</p>
+      </div>
+      <div class="footer-col">
+        <h4>NAVEGAÇÃO</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="modulos.html">Módulos</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>CONTATO</h4>
+        <a href="contato.html" class="footer-link">Falar com o grupo</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
