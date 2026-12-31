@@ -219,7 +219,7 @@ img {
 }
 
 .hero-visual-logo-full {
-  max-width: 340px;
+  max-width: 240px; /* era 340px (~30% menor) */
   width: 100%;
   height: auto;
   object-fit: contain;
@@ -227,12 +227,12 @@ img {
 
 .module-image-clean,
 .section-image-clean {
-  max-width: 100%;
+  max-width: 70%; /* era 100% (~30% menor) */
   height: auto;
   display: block;
+  margin: 0 auto;
   object-fit: contain;
 }
-
 .hero-visual-box {
   aspect-ratio: 1 / 0.85;
   border-radius: 20px;
@@ -807,6 +807,10 @@ img {
   height: 48px;
   width: auto;
   object-fit: contain;
+}
+
+.footer-logo-c4ai {
+  height: 68px; /* ajuste fino: teste entre 64px e 76px até ficar igual ao da USP */
 }
 
 .footer-brand h4 {
